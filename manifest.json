@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.pct15.catholic-bible-verse",
+  "name": "Catholic Bible Verse Everyday",
+  "version": "1.0.0",
+  "author": "Pct15",
+  "license": "MIT",
+  "description": "A new verse every day from a Catholic Bible, deuterocanonical books included. Works offline, with the Douay-Rheims and the Catholic Public Domain Version built in.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "VerseWidget.qml" },
+  "barWidget": {
+    "displayName": "Catholic Bible Verse",
+    "description": "Today's verse from a Catholic Bible, with the full text in a popup.",
+    "category": "Info",
+    "aliases": ["bible", "verse", "scripture", "catholic", "daily verse"],
+    "allowMultiple": false,
+    "defaultSection": "centerEnd",
+    "defaults": {
+      "translation": "Douay-Rheims",
+      "showReference": true
+    },
+    "schema": [
+      { "key": "translation", "type": "enum", "label": "Translation", "options": ["Douay-Rheims", "CPDV"], "defaultValue": "Douay-Rheims", "description": "Douay-Rheims is the traditional text. CPDV is in modern English." },
+      { "key": "showReference", "type": "boolean", "label": "Show the reference in the bar", "defaultValue": true, "description": "When off, or on a vertical bar, only the icon shows." }
+    ]
+  }
+}
